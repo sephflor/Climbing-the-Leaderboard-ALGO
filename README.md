@@ -1,1 +1,1 @@
-# Climbing-the-Leaderboard-ALGO
+# Climbing-the-Leaderboard-ALGO.The function first removes duplicate scores and sorts them descending. For each player’s score, it moves from the lowest ranked score upwards, assigning the rank as i + 2 to account for zero-based indexing and scores beaten.
